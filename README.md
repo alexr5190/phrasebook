@@ -1,10 +1,10 @@
 # Phrasebook 1.0 for Flipper Zero
 
-Phrasebook is an offline travel phrasebook. Choose a language, category, and English phrase to see its translation and an English-friendly pronunciation guide. The app includes 162 phrases in Czech, French (France), German, Italian, Polish, Portuguese (Brazil), and Spanish (Latin America).
+Phrasebook is an offline travel phrasebook. Choose a language, category, and English phrase to see its translation and an English-friendly pronunciation guide. The app includes in Czech, French, German, Italian, Polish, Portuguese (Brazil), and Spanish (Latin America).
 
 ## Install and use
 
-Copy the release file `phrasebook.fap` to `apps/Tools/` on the Flipper's microSD card. Open **Apps → Tools → Phrasebook**. The FAP includes the phrase tables and splash image.
+Copy the release file `phrasebook.fap` to `apps/Tools/` on the Flipper's microSD card. Open **Apps → Tools → Phrasebook**.
 
 | Button | Action |
 | --- | --- |
@@ -13,7 +13,7 @@ Copy the release file `phrasebook.fap` to `apps/Tools/` on the Flipper's microSD
 | Left / Right | Read the previous or next available phrase in the same category |
 | Back | Return one menu level, or exit from the language list |
 
-Basics and Emergency appear first. Other categories follow in alphabetical order, with Geek Culture last. The phrase menu shows the category and language code, such as `Basics - ES`. Pronunciations are approximations for English speakers.
+Basics and Emergency automatically appear at the top of the category list. Other categories follow in alphabetical order, with geek culture last. The phrase menu shows the category and language code, such as `Basics - ES`. Pronunciations are intended as approximations for English speakers.
 
 ## Build from source
 
